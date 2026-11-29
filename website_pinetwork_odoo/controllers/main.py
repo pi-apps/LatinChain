@@ -394,6 +394,30 @@ class PiNetworkBaseController(http.Controller):
         elif accessed_path in ['/java-book/hardcover']:
             return http.request.redirect('https://www.amazon.com/dp/B0HSM29TXB' + '?tag=' + amazon_aff_code)
     
+    @http.route(['/html5-book/', '/html5-book/paperback', '/html5-book/ebook', '/html5-book/hardcover'], type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def html5_book(self, **kw):
+        amazon_aff_code = self.get_amazon_affiliate_code()
+        
+        accessed_path = http.request.httprequest.path
+        if accessed_path in ['/html5-book/', '/html5-book/paperback']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HT8ST85X' + '?tag=' + amazon_aff_code)
+        elif accessed_path in ['/html5-book/ebook']:
+            return http.request.redirect('https://www.amazon.com/dp/B0H12FWLNY' + '?tag=' + amazon_aff_code)
+        elif accessed_path in ['/html5-book/hardcover']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HT8W567F' + '?tag=' + amazon_aff_code)
+    
+    @http.route(['/sql-book/', '/sql-book/paperback', '/sql-book/ebook', '/sql-book/hardcover'], type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def sql_book(self, **kw):
+        amazon_aff_code = self.get_amazon_affiliate_code()
+        
+        accessed_path = http.request.httprequest.path
+        if accessed_path in ['/sql-book/', '/sql-book/paperback']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HT8YSRQS' + '?tag=' + amazon_aff_code)
+        elif accessed_path in ['/sql-book/ebook']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HF58HW27' + '?tag=' + amazon_aff_code)
+        elif accessed_path in ['/sql-book/hardcover']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HT94VMJ7' + '?tag=' + amazon_aff_code)
+    
     @http.route(['/bstocks-book/', '/bstocks-book/paperback', '/bstocks-book/ebook', '/bstocks-book/hardcover'], type='http', auth="public", website=True, methods=['GET'], csrf=False)
     def bstocks_book(self, **kw):
         amazon_aff_code = self.get_amazon_affiliate_code()
