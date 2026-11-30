@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-19 18:09+0000\n"
-"PO-Revision-Date: 2026-11-19 18:09+0000\n"
+"POT-Creation-Date: 2026-11-30 13:16+0000\n"
+"PO-Revision-Date: 2026-11-30 13:16+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -308,7 +308,15 @@ msgid "(6×160,000)+(5×8,000)"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid ""
+"(As Amazon associates we earn from qualifying purchases - Como afiliados de "
+"Amazon, ganamos con las compras que califican)"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.latinchain_mainnet_redirect
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
 msgid "(Go to LatinChain Mainnet)"
 msgstr ""
 
@@ -1537,6 +1545,14 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
 msgid ""
+"<br/><strong>HTML5 Technical Training en Español<br/> (ASIN: B0H12FWLNY, "
+"ASIN: B0HT8ST85X and ASIN: B0HT8W567F)<br/> (ISBN: 979-8147092552 and ISBN: "
+"979-8147097144)</strong><br/> ("
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid ""
 "<br/><strong>How to develop a Pi App (webapp) on the Pi Network<br/> (ASIN: "
 "B0DK3NJ23V, ASIN: B0DK4N3XTB and ASIN: B0HMFFKM4J)<br/> (ISBN: "
 "979-8343272321 and ISBN: 979-8160746227)</strong><br/> ("
@@ -1547,6 +1563,14 @@ msgstr ""
 msgid ""
 "<br/><strong>How to develop a Pi App on Pi Network: LatinChain "
 "Academy</strong><br/> ("
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid ""
+"<br/><strong>Java Technical Training en Español<br/> (ASIN: B0HSLL9K2L, "
+"ASIN: B0HSM49VQG and ASIN: B0HSM29TXB)<br/> (ISBN: 979-8144868297 and ISBN: "
+"979-8144871334)</strong><br/> ("
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -1619,8 +1643,23 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
 msgid ""
+"<br/><strong>PHP Technical Training en Español<br/> (ASIN: B0HSKDR315 and "
+"ASIN: B0HSLQ926C)<br/> (ISBN: 979-8144864053)</strong><br/> ("
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid ""
 "<br/><strong>Python Technical Training en Español<br/> (ASIN: B0HQY8QQ8V and"
 " ASIN: B0HQYD7CP8)<br/> (ISBN: 979-8141016363)</strong><br/> ("
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid ""
+"<br/><strong>SQL Technical Training en Español<br/> (ASIN: B0HF58HW27, ASIN:"
+" B0HT8YSRQS and ASIN: B0HT94VMJ7)<br/> (ISBN: 979-8147104033 and ISBN: "
+"979-8147109519)</strong><br/> ("
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -1680,6 +1719,12 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid "<br/>Choose your app:<br/><br/>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid ""
+"<br/>Get the best quality from Amazon in this selection of products<br/>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -3930,6 +3975,11 @@ msgid ""
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Amazon Basics on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.certification
 msgid "<strong>And more...</strong>"
 msgstr ""
@@ -3944,6 +3994,21 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid "<strong>App Store</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Best Sellers Computers and Accessories on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Best Sellers Electronics on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Best Sellers on Amazon</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -3989,6 +4054,11 @@ msgid ""
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Cellphones and Accessories Deals on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.xiangqi
 msgid "<strong>Chariot (车):</strong> Moves any distance orthogonally."
 msgstr ""
@@ -4004,6 +4074,11 @@ msgid "<strong>Chess</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Computers and Accessories Deals on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.languagelearning
 msgid "<strong>Courses for English Speakers</strong>"
 msgstr ""
@@ -4014,10 +4089,20 @@ msgid "<strong>Cursos para Hispanos Hablantes</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Deals on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid ""
 "<strong>Decentralized Finance (DeFi):</strong> Ethereum enabled the creation"
 " of lending platforms, decentralized exchanges, and automated market makers."
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.certification
+msgid "<strong>Development: Odoo, Pi Apps, Quantum, AI</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -4039,6 +4124,11 @@ msgid ""
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Electronic Deals on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.xiangqi
 msgid ""
 "<strong>Elephant (相 / 象):</strong> Moves 2 steps diagonally. Cannot cross "
@@ -4057,6 +4147,16 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.calcplayer
 msgid "<strong>Example for ⁴√16</strong>: Press 4 → ⁿ√ → 16 → = (result: 2)"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>FIFA World Cup 2026 Products on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>FIFA World Cup 2026 Soccer Ball on Amazon</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -4121,6 +4221,11 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.calcplayer
 msgid "<strong>Inverse trigonometric functions</strong>: asin, acos, atan"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Korean Pop Music on Amazon</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -4201,8 +4306,18 @@ msgid ""
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Move and Shakers on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.certification
 msgid "<strong>Music Player</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>New Releases on Amazon</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -4211,11 +4326,6 @@ msgid ""
 "<strong>Note:</strong> Some channels block playback outside of YouTube. If a"
 " channel shows <strong>\"Video unavailable\"</strong>, use the red button "
 "below the player to open it directly in the YouTube app or website."
-msgstr ""
-
-#. module: website_pinetwork_games_odoo
-#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.certification
-msgid "<strong>Odoo Development</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -4238,6 +4348,16 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid "<strong>Play Store</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Pop Music on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Prefabricated Portable Houses on Amazon</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -4281,6 +4401,46 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.rules
 msgid "<strong>Rules</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Shoes Adidas on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Shoes Deals on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Shoes New Balance on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Shoes Nike on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Shoes PUMA on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Shoes Reebok on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Shoes Skechers on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Shoes Under Armour on Amazon</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -4375,6 +4535,16 @@ msgid ""
 "<strong>Verified Status:</strong> Users who choose to support the ecosystem "
 "via donations can unlock \"Verified\" status. This signals your commitment "
 "to the community."
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Video Games Consoles on Amazon</strong>"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "<strong>Video Games on Amazon</strong>"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -4642,6 +4812,11 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid "Access from Pi Browser to give us a tip."
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
+msgid "Access from Pi Browser."
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -4944,6 +5119,11 @@ msgid "Books compilation"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "Boost LatinChain Rank on Mainnet"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid "Boost Pi mining power <i class=\"fa fa-bolt\"/> here"
 msgstr ""
@@ -4996,6 +5176,11 @@ msgid "Business improvement"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "But first, do you like LatinChain Platform?. Try the following links."
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid ""
 "By <strong>Staking Pi</strong> on our app within the Pi Browser, you help "
@@ -5021,6 +5206,7 @@ msgstr ""
 
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
 msgid "CHAT IRC"
 msgstr ""
 
@@ -5032,6 +5218,11 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid "CHESS"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "CLICK HERE"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -5122,6 +5313,11 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.texttospeechplayer
 msgid "Characters: <span id=\"charCount\">0</span> / 4000"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
+msgid "Chat IRC"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -6258,6 +6454,7 @@ msgstr ""
 
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.latinchain_mainnet_redirect
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
 msgid "Go to LatinChain Testnet"
 msgstr ""
 
@@ -6404,6 +6601,11 @@ msgid ""
 "<strong>Set your Memo ID or Payment ID here and click in Save. You can find "
 "your Memo ID or Payment ID by accessing to TXID link in Pi "
 "Blockexplorer</strong>:"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
+msgid "Help Chat"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -8311,6 +8513,11 @@ msgstr ""
 
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.modal
+msgid "Pi Hackathon 2021"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.modal
 msgid "Pi Hackathon Announcement"
 msgstr ""
 
@@ -8397,6 +8604,16 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.rules
 msgid "PingPong"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
+msgid "Pioneers"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "Pioneers Chat"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -8588,6 +8805,11 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
 msgid "Programming"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "Programming and Database"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -8978,6 +9200,7 @@ msgstr ""
 
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
 msgid "STAKE PI"
 msgstr ""
 
@@ -9283,6 +9506,11 @@ msgstr ""
 
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "Show only Amazon best sellers and deals"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
 msgid "Show only Amazon books: LatinChain Academy"
 msgstr ""
 
@@ -9472,6 +9700,11 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.texttospeechplayer
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.webcode
 msgid "Stop"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
+msgid "Store"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -9906,6 +10139,11 @@ msgid "Today"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "Today's Best Products on Amazon"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid "Today's tasks"
 msgstr ""
@@ -10084,7 +10322,7 @@ msgstr ""
 
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
-msgid "Unlock Everything"
+msgid "Unlock v0"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -10105,6 +10343,11 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid "Unlock v4"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
+msgid "Unlock-All"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
@@ -10389,6 +10632,11 @@ msgstr ""
 #. module: website_pinetwork_games_odoo
 #: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.mainpage
 msgid "Wear Pi"
+msgstr ""
+
+#. module: website_pinetwork_games_odoo
+#: model_terms:ir.ui.view,arch_db:website_pinetwork_games_odoo.reading_club
+msgid "Web Design"
 msgstr ""
 
 #. module: website_pinetwork_games_odoo
