@@ -2844,7 +2844,17 @@ $( document ).ready(function() {
             setTimeout(function ()
             {
                 if(pi_user_id == "" && pi_user_code == "")
+                {
+                    $(".show-while-loading").show();
+                }
+            }, 5000);
+            
+            setTimeout(function ()
+            {
+                if(pi_user_id == "" && pi_user_code == "")
+                {
                     auth();
+                }
                     
                 setTimeout(function ()
                 {
