@@ -1224,7 +1224,6 @@
                                 </div>
                                 
                                 <img class="img-fluid" style="max-width: 300px; max-height: 300px; border-radius: 30px;" src="/website_pinetwork_games_odoo/static/src/img/club/icon-latinchain-browser.png?v=1.105"/>
-                                <br/>
                                 
                                 <div id="messageBox" style="display: none;">
                                     <!-- Your message content goes here -->
@@ -1244,6 +1243,7 @@
                                 
                                 <br/>
                                 <div t-if="link_back">
+                                    <br/>
                                     <a id="back" class="btn btn-info rounded back" style="margin-bottom:15px;" t-att-href="link_back" target="_blank"><div><i class="fa fa-step-backward"></i></div><div t-if="link_text"><span t-esc="link_text"/></div></a>
                                 </div>
                                 <h1 t-if="not with_links">Welcome to the merchandise buying center for LatinChain (Pi Network Crypto) and Cesar OpenSource (Youtube) Fans</h1>
