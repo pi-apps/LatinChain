@@ -2841,13 +2841,13 @@ $( document ).ready(function() {
         {
             auth();
             
-            setTimeout(function ()
+            /*setTimeout(function ()
             {
                 if(pi_user_id == "" && pi_user_code == "")
                 {
                     $(".show-while-loading").show();
                 }
-            }, 2000);
+            }, 2000);*/
             
             setTimeout(function ()
             {
