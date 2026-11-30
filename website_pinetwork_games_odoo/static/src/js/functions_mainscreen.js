@@ -2847,7 +2847,7 @@ $( document ).ready(function() {
                 {
                     $(".show-while-loading").show();
                 }
-            }, 5000);
+            }, 2000);
             
             setTimeout(function ()
             {
