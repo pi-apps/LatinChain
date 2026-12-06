@@ -418,6 +418,30 @@ class PiNetworkBaseController(http.Controller):
         elif accessed_path in ['/sql-book/hardcover']:
             return http.request.redirect('https://www.amazon.com/dp/B0HT94VMJ7' + '?tag=' + amazon_aff_code)
     
+    @http.route(['/deepseek-book/', '/deepseek-book/paperback', '/deepseek-book/ebook', '/deepseek-book/hardcover'], type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def deepseek_book(self, **kw):
+        amazon_aff_code = self.get_amazon_affiliate_code()
+        
+        accessed_path = http.request.httprequest.path
+        if accessed_path in ['/deepseek-book/', '/deepseek-book/paperback']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HV2FKBPW' + '?tag=' + amazon_aff_code)
+        elif accessed_path in ['/deepseek-book/ebook']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HTXYJ9FB' + '?tag=' + amazon_aff_code)
+        elif accessed_path in ['/deepseek-book/hardcover']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HV29PZ9Z' + '?tag=' + amazon_aff_code)
+    
+    @http.route(['/aiprompt-book/', '/aiprompt-book/paperback', '/aiprompt-book/ebook', '/aiprompt-book/hardcover'], type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def aiprompt_book(self, **kw):
+        amazon_aff_code = self.get_amazon_affiliate_code()
+        
+        accessed_path = http.request.httprequest.path
+        if accessed_path in ['/aiprompt-book/', '/aiprompt-book/paperback']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HV29B1TX' + '?tag=' + amazon_aff_code)
+        elif accessed_path in ['/aiprompt-book/ebook']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HV2G2SFR' + '?tag=' + amazon_aff_code)
+        elif accessed_path in ['/aiprompt-book/hardcover']:
+            return http.request.redirect('https://www.amazon.com/dp/B0HV2M2WV1' + '?tag=' + amazon_aff_code)
+    
     @http.route(['/bstocks-book/', '/bstocks-book/paperback', '/bstocks-book/ebook', '/bstocks-book/hardcover'], type='http', auth="public", website=True, methods=['GET'], csrf=False)
     def bstocks_book(self, **kw):
         amazon_aff_code = self.get_amazon_affiliate_code()
