@@ -2333,6 +2333,44 @@
                                                 </div>
                                                 <div class="product">
                                                     <hr/>
+                                                    <t t-set="link_value" t-value="'https://www.amazon.com/s?k=colgate&amp;crid=32KI81BZKZI17&amp;sprefix=c%2Caps%2C891&amp;linkCode=ll2&amp;tag=' + link_tag_code + '&amp;linkId=ec92f21cf2a29b6fb20ec4f7461877c3&amp;language=en_US&amp;ref_=as_li_ss_tl'"/> 
+                                                    <a t-att-href="link_value" target="_blank" class="btn btn-link amazon-list"><strong>Colgate Products on Amazon</strong></a>
+                                                    <br/>Get the best quality from Amazon in this selection of products<br/>
+                                                    <div t-if="(shopping and not option) or (shopping and option=='amazon')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                                        <br/>
+                                                        <ins class="adsbygoogle"
+                                                             style="display:block"
+                                                             data-ad-client="ca-pub-2334449220276386"
+                                                             data-ad-slot="6625994850"
+                                                             data-ad-format="auto"
+                                                             data-full-width-responsive="true"></ins>
+                                                        <script>
+                                                             (adsbygoogle = window.adsbygoogle || []).push({});
+                                                        </script>
+                                                        <br/>
+                                                    </div>
+                                                </div>
+                                                <div class="product">
+                                                    <hr/>
+                                                    <t t-set="link_value" t-value="'https://www.amazon.com/s?k=ramen&amp;crid=2M62VUQI42K81&amp;sprefix=ramen%2Caps%2C699&amp;linkCode=ll2&amp;tag=' + link_tag_code + '&amp;linkId=02183818400a6f7f53b54fe8e5266749&amp;language=en_US&amp;ref_=as_li_ss_tl'"/>
+                                                    <a t-att-href="link_value" target="_blank" class="btn btn-link amazon-list"><strong>Ramen Products on Amazon</strong></a>
+                                                    <br/>Get the best quality from Amazon in this selection of products<br/>
+                                                    <div t-if="(shopping and not option) or (shopping and option=='amazon')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                                        <br/>
+                                                        <ins class="adsbygoogle"
+                                                             style="display:block"
+                                                             data-ad-client="ca-pub-2334449220276386"
+                                                             data-ad-slot="6625994850"
+                                                             data-ad-format="auto"
+                                                             data-full-width-responsive="true"></ins>
+                                                        <script>
+                                                             (adsbygoogle = window.adsbygoogle || []).push({});
+                                                        </script>
+                                                        <br/>
+                                                    </div>
+                                                </div>
+                                                <div class="product">
+                                                    <hr/>
                                                     <t t-set="link_value" t-value="'https://www.amazon.com/s?k=fifa+world+cup+2026&amp;crid=1F51JCUOLVOLW&amp;sprefix=FIFA+World+%2Caps%2C339&amp;linkCode=sl2&amp;tag=' + link_tag_code + '&amp;linkId=3516e238a76d1daa510d09937b17e8e8&amp;language=en_US&amp;ref_=as_li_ss_tl'"/> 
                                                     <a t-att-href="link_value" target="_blank" class="btn btn-link amazon-list"><strong>FIFA World Cup 2026 Products on Amazon</strong></a>
                                                     <br/>Get the best quality from Amazon in this selection of products<br/>
