@@ -1233,10 +1233,10 @@
                                 <nav t-if="with_links" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-bottom">
                                   <div class="container-fluid" style="text-align:center; max-width: 810px;">
                                     <a class="navbar-brand" href="#share-message-1" onclick="$('#show-all').click()"><i class="fa-solid fa-globe"></i></a>
-                                    <a class="navbar-brand" href="#spring-clothing" onclick="$('#show-spring-clothing').click()"><i class="fa-solid fa-shirt"></i></a>
                                     <a class="navbar-brand" href="#amazon-books" onclick="$('#show-amazon-books').click()"><i class="fa-solid fa-book-open"></i></a>
-                                    <a class="navbar-brand" href="#udemy-courses" onclick="$('#show-udemy-courses').click()"><i class="fa-solid fa-graduation-cap"></i></a>
                                     <a class="navbar-brand" href="#amazon-best-deals" onclick="$('#show-amazon-best-deals').click()"><i class="fa-brands fa-amazon"></i></a>
+                                    <a class="navbar-brand" href="#udemy-courses" onclick="$('#show-udemy-courses').click()"><i class="fa-solid fa-graduation-cap"></i></a>
+                                    <a class="navbar-brand" href="#spring-clothing" onclick="$('#show-spring-clothing').click()"><i class="fa-solid fa-shirt"></i></a>
                                     <!-- Toggler button and menu items here -->
                                   </div>
                                 </nav>
@@ -1271,7 +1271,7 @@
                                 <!--<h3 t-if="with_links">From Venezuela you can use mailboxes to import from the USA (find your own in your country): Zoom, Telocomproenusa, etc.</h3>
                                 -->
                                 <h3 t-if="not with_links">Udemy courses, Amazon Books.</h3>
-                                <h3 t-elif="with_links" id="share-message-1">LatinChain Fans &amp; Learning Club: Clothing, LatinChain Academy (Amazon Books, Udemy courses). Shipping worldwide.</h3>
+                                <h3 t-elif="with_links">LatinChain Fans &amp; Learning Club: Clothing, LatinChain Academy (Amazon Books, Udemy courses). Shipping worldwide.</h3>
                                 <h5 t-if="with_links">Contact: latinchain.info@gmail.com</h5>
                                 
                                 <h5>
@@ -1293,6 +1293,11 @@
                                 <div style="margin-bottom:5px" class="col-12">
                                     <a href="https://latinchaintest9869.pinet.com/index-nopopup" target="_blank" class="col-12 btn btn-link mb-2 o_default_snippet_text">Go to LatinChain Testnet</a>
                                 </div>
+                                
+                                <h3>I repeat ;-)</h3>
+                                <h3 t-if="not with_links">Udemy courses, Amazon Books.</h3>
+                                <h3 t-elif="with_links" id="share-message-1">LatinChain Fans &amp; Learning Club: Clothing, LatinChain Academy (Amazon Books, Udemy courses). Shipping worldwide.</h3>
+                                <h5 t-if="with_links">Contact: latinchain.info@gmail.com</h5>
                                 
                                 <h5>
                                     Go down for more
@@ -1323,17 +1328,17 @@
                                           </label>
                                         </div>
                                         <hr/>
-                                        <div class="form-check" style="margin-bottom: 10px" t-if="with_links">
-                                          <input class="form-check-input" type="radio" name="show-section" id="show-spring-clothing" value="show-spring-clothing" />
-                                          <label class="form-check-label" for="show-spring-clothing">
-                                            <h3>Show only Clothing store</h3>
-                                          </label>
-                                        </div>
-                                        <hr/>
                                         <div class="form-check" style="margin-bottom: 10px">
                                           <input class="form-check-input" type="radio" name="show-section" id="show-amazon-books" value="show-amazon-books" />
                                           <label class="form-check-label" for="show-amazon-books">
                                             <h3>Show only Amazon books: LatinChain Academy</h3>
+                                          </label>
+                                        </div>
+                                        <hr t-if="with_links"/>
+                                        <div class="form-check" style="margin-bottom: 10px" t-if="with_links">
+                                          <input class="form-check-input" type="radio" name="show-section" id="show-amazon-best-deals" value="show-amazon-best-deals" />
+                                          <label class="form-check-label" for="show-amazon-best-deals">
+                                            <h3>Show only Amazon best sellers and deals</h3>
                                           </label>
                                         </div>
                                         <hr t-if="with_links"/>
@@ -1345,9 +1350,9 @@
                                         </div>
                                         <hr t-if="with_links"/>
                                         <div class="form-check" style="margin-bottom: 10px" t-if="with_links">
-                                          <input class="form-check-input" type="radio" name="show-section" id="show-amazon-best-deals" value="show-amazon-best-deals" />
-                                          <label class="form-check-label" for="show-amazon-best-deals">
-                                            <h3>Show only Amazon best sellers and deals</h3>
+                                          <input class="form-check-input" type="radio" name="show-section" id="show-spring-clothing" value="show-spring-clothing" />
+                                          <label class="form-check-label" for="show-spring-clothing">
+                                            <h3>Show only Clothing store</h3>
                                           </label>
                                         </div>
                                         <hr/>
@@ -1356,122 +1361,6 @@
                                       <span class="input-group-text" id="inputGroup-sizing-lg" style="color: black !important"><i class="fa-solid fa-magnifying-glass"></i></span>
                                       <input type="text" class="search-collectibles form-control" placeholder="Search Shopping Items" aria-label="Search collectibles" aria-describedby="inputGroup-sizing-lg" />
                                     </div>
-                                </div>
-                                
-                                <!--
-                                <div t-if="shopping" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                    <br/>
-                                    <ins class="adsbygoogle"
-                                         style="display:block"
-                                         data-ad-client="ca-pub-2334449220276386"
-                                         data-ad-slot="6625994850"
-                                         data-ad-format="auto"
-                                         data-full-width-responsive="true"></ins>
-                                    <script>
-                                         (adsbygoogle = window.adsbygoogle || []).push({});
-                                    </script>
-                                    <br/>
-                                </div>
-                                -->
-                                
-                                <div t-if="with_links" class="spring-clothing" id="spring-clothing">
-                                    <br/>
-                                    <div style="margin-bottom:5px; padding:5px" class="border border-top-0">
-                                        <h3>Clothing and Collectibles in César OpenSource and LatinChain Store</h3>
-                                    </div>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product">
-                                        <!--<iframe style="border-radius:24px;border:none" src="https://embed.creator-spring.com/widget?slug=my-store-10dea32&amp;per=30&amp;currency=&amp;page=1&amp;layout=carousel-wide&amp;theme=light" title="César OpenSource Store Merch store powered by Spring" width="100%" height="420" data-reactroot=""></iframe>-->
-                                        Here for all clothing:<br/>
-                                        <a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store" target="_blank" class="col-12 href-external btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-store"></i></div><div>César&amp;LatinChain Fans Store</div><div>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans</div></strong></a>
-                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://scknahadzvkxdxilgapm.supabase.co/storage/v1/object/public/alpha-public/optimized/b457dc0b-22ea-41a5-8f44-20cec4314ce8/listing-mockups/e4dc00b8-fa31-42c7-bb3e-76385ff470fe/8c0edf3c5126913be25912c87a0499eb16313e1c256b10c1f84787db2f869d58.webp" width="210px" height="180px" /><br/><strong>Cesar OpenSource Hat v2</strong><br/>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans<t t-if="with_links"><br/><a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store/cesar-opensource-hat-v2" target="_blank">Link</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://scknahadzvkxdxilgapm.supabase.co/storage/v1/object/public/alpha-public/optimized/b457dc0b-22ea-41a5-8f44-20cec4314ce8/listing-mockups/98d900cd-b944-4282-8585-b8cf58155c05/ece0c36978acabf3d94d3b1c35b2da27f2a3af3dd7f43dd0ed8c0a4720b47416.webp" width="210px" height="180px" /><br/><strong>Cesar OpenSource Hat v3</strong><br/>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans<t t-if="with_links"><br/><a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store/cesar-opensource-hat-v3" target="_blank">Link</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://scknahadzvkxdxilgapm.supabase.co/storage/v1/object/public/alpha-public/optimized/b457dc0b-22ea-41a5-8f44-20cec4314ce8/listing-mockups/59c6077e-b989-404d-8ec4-b43ea776e02b/ad199cd6205c00767dfc485f09c213321fe5080d538711e8b78f9860b5920c2c.webp" width="210px" height="180px" /><br/><strong>Cesar OpenSource Mug v2</strong><br/>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans<t t-if="with_links"><br/><a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store/cesar-opensource-mug-v2" target="_blank">Link</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://scknahadzvkxdxilgapm.supabase.co/storage/v1/object/public/alpha-public/optimized/b457dc0b-22ea-41a5-8f44-20cec4314ce8/listing-mockups/85eba0af-d571-47e9-a3c5-5e196d8c3d6c/a8223a81a7476e8d5305105f550d6d98a0d3a3affdb02a1b4783e011797dbe36.webp" width="210px" height="180px" /><br/><strong>Cesar OpenSource LatinChain Hoodie1</strong><br/>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans<t t-if="with_links"><br/><a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store/cesar-opensource-latinchain-hoodie1" target="_blank">Link</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://scknahadzvkxdxilgapm.supabase.co/storage/v1/object/public/alpha-public/optimized/b457dc0b-22ea-41a5-8f44-20cec4314ce8/listing-mockups/f692388b-f141-4cef-a95b-7757353da550/d28f73488e9fa2ad2b59c96ea3b9b8882a7885fae07c6cbb15d6405e3c5f38a6.webp" width="210px" height="180px" /><br/><strong>Cesar OpenSource Pi Node Backpack</strong><br/>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans<t t-if="with_links"><br/><a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store/cesar-opensource-pi-node-bagpack" target="_blank">Link</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
                                 </div>
                                 
                                 <!--
@@ -1963,120 +1852,6 @@
                                     </h5>
                                     <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://m.media-amazon.com/images/I/71im17Zl6AL._SL1499_.jpg" width="120px" height="180px" /><br/><strong>Todo sobre Biometría en Español<br/> (ASIN: B0DL3DCHMT and ASIN: B0DL45M8C4)<br/> (ISBN: 979-8344533957)</strong><br/> (<div style="display:inline;">Tech</div>) (<div style="display:inline;">Spanish</div>)<div style="">Amazon Book Author: César Cordero</div> <t t-if="with_links"><a href="/all-biometrics-book/ebook" target="_blank">eBook</a> | <a href="/all-biometrics-book/paperback" target="_blank">Paperback</a></t>
                                         <div t-if="(shopping and not option) or (shopping and option=='books')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                </div>
-                                
-                                <!--
-                                <div t-if="shopping" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                    <br/>
-                                    <ins class="adsbygoogle"
-                                         style="display:block"
-                                         data-ad-client="ca-pub-2334449220276386"
-                                         data-ad-slot="6625994850"
-                                         data-ad-format="auto"
-                                         data-full-width-responsive="true"></ins>
-                                    <script>
-                                         (adsbygoogle = window.adsbygoogle || []).push({});
-                                    </script>
-                                    <br/>
-                                </div>
-                                -->
-                                
-                                <div class="udemy-courses" id="udemy-courses">
-                                    <br/>
-                                    <div style="margin-bottom:5px; padding:5px" class="border border-top-0">
-                                        <h3>Udemy courses: LatinChain Academy</h3>
-                                        <h5>(all courses with personalized Certificate of Completion)</h5>
-                                    </div>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/6505675_3364_4.jpg" width="180px" height="110px" /><br/><strong>How to develop a Pi App on Pi Network: LatinChain Academy</strong><br/> (<div style="display:inline;">Tech</div>) (<div style="display:inline;">English</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/piapps-course/" target="_blank">Udemy course</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/4538222_ce85_5.jpg" width="180px" height="110px" /><br/><strong>Odoo 14 Technical Training en Español: LatinChain Academy</strong><br/> (<div style="display:inline;">Tech</div>) (<div style="display:inline;">Spanish</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/odoo-tech-course/" target="_blank">Udemy course</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/6956213_6b6f.jpg" width="180px" height="110px" /><br/><strong>Mastering Google Gemini AI y NotebookLM: LatinChain Academy</strong><br/> (<div style="display:inline;">Tech</div>) (<div style="display:inline;">Spanish</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/ai-master-course/" target="_blank">Udemy course</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/7391823_72b6_2.jpg" width="180px" height="110px" /><br/><strong>Curso de Seguridad Web y GNU/Linux: LatinChain Academy</strong><br/> (<div style="display:inline;">Web Security/Operative Systems</div>) (<div style="display:inline;">Spanish</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/websec-linux-course/" target="_blank">Udemy course</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/6522069_77ba.jpg" width="180px" height="110px" /><br/><strong>Aprende Inglés práctico hoy mismo: LatinChain Academy</strong><br/> (<div style="display:inline;">Languages</div>) (<div style="display:inline;">English</div> <div style="display:inline;">and</div> <div style="display:inline;">Spanish</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/english-course/" target="_blank">Udemy course</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
-                                            <br/>
-                                            <ins class="adsbygoogle"
-                                                 style="display:block"
-                                                 data-ad-client="ca-pub-2334449220276386"
-                                                 data-ad-slot="6625994850"
-                                                 data-ad-format="auto"
-                                                 data-full-width-responsive="true"></ins>
-                                            <script>
-                                                 (adsbygoogle = window.adsbygoogle || []).push({});
-                                            </script>
-                                            <br/>
-                                        </div>
-                                    </h5>
-                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/6595211_0834_3.jpg" width="180px" height="110px" /><br/><strong>Cómo crear tu marca personal: LatinChain Academy</strong><br/> (<div style="display:inline;">Business improvement</div>) (<div style="display:inline;">Spanish</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/brand-course/" target="_blank">Udemy course</a></t>
-                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
                                             <br/>
                                             <ins class="adsbygoogle"
                                                  style="display:block"
@@ -2638,6 +2413,236 @@
                                             </h3>
                                         </div>
                                     </div>
+                                </div>
+                                
+                                <!--
+                                <div t-if="shopping" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                    <br/>
+                                    <ins class="adsbygoogle"
+                                         style="display:block"
+                                         data-ad-client="ca-pub-2334449220276386"
+                                         data-ad-slot="6625994850"
+                                         data-ad-format="auto"
+                                         data-full-width-responsive="true"></ins>
+                                    <script>
+                                         (adsbygoogle = window.adsbygoogle || []).push({});
+                                    </script>
+                                    <br/>
+                                </div>
+                                -->
+                                
+                                <div class="udemy-courses" id="udemy-courses">
+                                    <br/>
+                                    <div style="margin-bottom:5px; padding:5px" class="border border-top-0">
+                                        <h3>Udemy courses: LatinChain Academy</h3>
+                                        <h5>(all courses with personalized Certificate of Completion)</h5>
+                                    </div>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/6505675_3364_4.jpg" width="180px" height="110px" /><br/><strong>How to develop a Pi App on Pi Network: LatinChain Academy</strong><br/> (<div style="display:inline;">Tech</div>) (<div style="display:inline;">English</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/piapps-course/" target="_blank">Udemy course</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/4538222_ce85_5.jpg" width="180px" height="110px" /><br/><strong>Odoo 14 Technical Training en Español: LatinChain Academy</strong><br/> (<div style="display:inline;">Tech</div>) (<div style="display:inline;">Spanish</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/odoo-tech-course/" target="_blank">Udemy course</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/6956213_6b6f.jpg" width="180px" height="110px" /><br/><strong>Mastering Google Gemini AI y NotebookLM: LatinChain Academy</strong><br/> (<div style="display:inline;">Tech</div>) (<div style="display:inline;">Spanish</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/ai-master-course/" target="_blank">Udemy course</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/7391823_72b6_2.jpg" width="180px" height="110px" /><br/><strong>Curso de Seguridad Web y GNU/Linux: LatinChain Academy</strong><br/> (<div style="display:inline;">Web Security/Operative Systems</div>) (<div style="display:inline;">Spanish</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/websec-linux-course/" target="_blank">Udemy course</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/6522069_77ba.jpg" width="180px" height="110px" /><br/><strong>Aprende Inglés práctico hoy mismo: LatinChain Academy</strong><br/> (<div style="display:inline;">Languages</div>) (<div style="display:inline;">English</div> <div style="display:inline;">and</div> <div style="display:inline;">Spanish</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/english-course/" target="_blank">Udemy course</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/6595211_0834_3.jpg" width="180px" height="110px" /><br/><strong>Cómo crear tu marca personal: LatinChain Academy</strong><br/> (<div style="display:inline;">Business improvement</div>) (<div style="display:inline;">Spanish</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/brand-course/" target="_blank">Udemy course</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                </div>
+                                
+                                <!--
+                                <div t-if="shopping" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                    <br/>
+                                    <ins class="adsbygoogle"
+                                         style="display:block"
+                                         data-ad-client="ca-pub-2334449220276386"
+                                         data-ad-slot="6625994850"
+                                         data-ad-format="auto"
+                                         data-full-width-responsive="true"></ins>
+                                    <script>
+                                         (adsbygoogle = window.adsbygoogle || []).push({});
+                                    </script>
+                                    <br/>
+                                </div>
+                                -->
+                                
+                                <div t-if="with_links" class="spring-clothing" id="spring-clothing">
+                                    <br/>
+                                    <div style="margin-bottom:5px; padding:5px" class="border border-top-0">
+                                        <h3>Clothing and Collectibles in César OpenSource and LatinChain Store</h3>
+                                    </div>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product">
+                                        <!--<iframe style="border-radius:24px;border:none" src="https://embed.creator-spring.com/widget?slug=my-store-10dea32&amp;per=30&amp;currency=&amp;page=1&amp;layout=carousel-wide&amp;theme=light" title="César OpenSource Store Merch store powered by Spring" width="100%" height="420" data-reactroot=""></iframe>-->
+                                        Here for all clothing:<br/>
+                                        <a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store" target="_blank" class="col-12 href-external btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-store"></i></div><div>César&amp;LatinChain Fans Store</div><div>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans</div></strong></a>
+                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://scknahadzvkxdxilgapm.supabase.co/storage/v1/object/public/alpha-public/optimized/b457dc0b-22ea-41a5-8f44-20cec4314ce8/listing-mockups/e4dc00b8-fa31-42c7-bb3e-76385ff470fe/8c0edf3c5126913be25912c87a0499eb16313e1c256b10c1f84787db2f869d58.webp" width="210px" height="180px" /><br/><strong>Cesar OpenSource Hat v2</strong><br/>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans<t t-if="with_links"><br/><a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store/cesar-opensource-hat-v2" target="_blank">Link</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://scknahadzvkxdxilgapm.supabase.co/storage/v1/object/public/alpha-public/optimized/b457dc0b-22ea-41a5-8f44-20cec4314ce8/listing-mockups/98d900cd-b944-4282-8585-b8cf58155c05/ece0c36978acabf3d94d3b1c35b2da27f2a3af3dd7f43dd0ed8c0a4720b47416.webp" width="210px" height="180px" /><br/><strong>Cesar OpenSource Hat v3</strong><br/>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans<t t-if="with_links"><br/><a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store/cesar-opensource-hat-v3" target="_blank">Link</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://scknahadzvkxdxilgapm.supabase.co/storage/v1/object/public/alpha-public/optimized/b457dc0b-22ea-41a5-8f44-20cec4314ce8/listing-mockups/59c6077e-b989-404d-8ec4-b43ea776e02b/ad199cd6205c00767dfc485f09c213321fe5080d538711e8b78f9860b5920c2c.webp" width="210px" height="180px" /><br/><strong>Cesar OpenSource Mug v2</strong><br/>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans<t t-if="with_links"><br/><a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store/cesar-opensource-mug-v2" target="_blank">Link</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://scknahadzvkxdxilgapm.supabase.co/storage/v1/object/public/alpha-public/optimized/b457dc0b-22ea-41a5-8f44-20cec4314ce8/listing-mockups/85eba0af-d571-47e9-a3c5-5e196d8c3d6c/a8223a81a7476e8d5305105f550d6d98a0d3a3affdb02a1b4783e011797dbe36.webp" width="210px" height="180px" /><br/><strong>Cesar OpenSource LatinChain Hoodie1</strong><br/>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans<t t-if="with_links"><br/><a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store/cesar-opensource-latinchain-hoodie1" target="_blank">Link</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://scknahadzvkxdxilgapm.supabase.co/storage/v1/object/public/alpha-public/optimized/b457dc0b-22ea-41a5-8f44-20cec4314ce8/listing-mockups/f692388b-f141-4cef-a95b-7757353da550/d28f73488e9fa2ad2b59c96ea3b9b8882a7885fae07c6cbb15d6405e3c5f38a6.webp" width="210px" height="180px" /><br/><strong>Cesar OpenSource Pi Node Backpack</strong><br/>Clothing in Amaze e-commerce for César (Youtube) and LatinChain (Pi Network Crypto) Fans<t t-if="with_links"><br/><a href="https://app.amazecommerce.com/shop/cesar-opensource-fans-store/cesar-opensource-pi-node-bagpack" target="_blank">Link</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='clothing')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
                                 </div>
                                 
                                 <div id='recent-posts-resume-list' style='margin-top: 30px; box-sizing: border-box; width: 100%;'></div>
