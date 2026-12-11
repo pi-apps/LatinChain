@@ -1207,8 +1207,63 @@
                                     $.colorbox({fixed: true, href:"/listof-comics", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
                                 });*/
                                 
-                                $(".listof-comics-1").click(function(){
-                                    $.colorbox({fixed: true, href:"/listof-comics-1", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
+                                $(".listof-comics-tech").click(function(){
+                                    $.colorbox({fixed: true, href:"/listof-comics-tech", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
+                                        onOpen: function() {
+                                            $("body").css("overflow", "hidden");
+                                        },
+                                        onClosed: function() {
+                                            $("body").css("overflow", "auto");
+                                        }
+                                    });
+                                });
+                                
+                                $(".listof-comics-japan").click(function(){
+                                    $.colorbox({fixed: true, href:"/listof-comics-japan", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
+                                        onOpen: function() {
+                                            $("body").css("overflow", "hidden");
+                                        },
+                                        onClosed: function() {
+                                            $("body").css("overflow", "auto");
+                                        }
+                                    });
+                                });
+                                
+                                $(".listof-comics-korea").click(function(){
+                                    $.colorbox({fixed: true, href:"/listof-comics-korea", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
+                                        onOpen: function() {
+                                            $("body").css("overflow", "hidden");
+                                        },
+                                        onClosed: function() {
+                                            $("body").css("overflow", "auto");
+                                        }
+                                    });
+                                });
+                                
+                                $(".listof-comics-china").click(function(){
+                                    $.colorbox({fixed: true, href:"/listof-comics-china", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
+                                        onOpen: function() {
+                                            $("body").css("overflow", "hidden");
+                                        },
+                                        onClosed: function() {
+                                            $("body").css("overflow", "auto");
+                                        }
+                                    });
+                                });
+                                
+                                $(".listof-comics-vietnam").click(function(){
+                                    $.colorbox({fixed: true, href:"/listof-comics-vietnam", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
+                                        onOpen: function() {
+                                            $("body").css("overflow", "hidden");
+                                        },
+                                        onClosed: function() {
+                                            $("body").css("overflow", "auto");
+                                        }
+                                    });
+                                });
+                                
+                                $(".listof-comics-mayas").click(function(){
+                                    $.colorbox({fixed: true, href:"/listof-comics-mayas", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
                                         onOpen: function() {
                                             $("body").css("overflow", "hidden");
                                         },
@@ -1309,7 +1364,22 @@
                                     <a href="https://chat.whatsapp.com/DPq167VZQnO8kCFSGOuOld?s=cl&amp;p=a&amp;iam=2" target="_blank" class="col-12 href-external btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-brands fa-whatsapp"></i></div><div>WHATSAPP CHAT</div><div>Group in Whatsapp</div></strong></a>
                                 </div>
                                 <div style="margin-bottom:5px;" class="col-12">
-                                    <a href="javascript:void(0);" class="listof-comics-1 col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic 1</div><div>Watch comic 1</div></strong></a>
+                                    <a href="javascript:void(0);" class="listof-comics-tech col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Tech</div><div>Watch comic Tech</div></strong></a>
+                                </div>
+                                <div style="margin-bottom:5px;" class="col-12">
+                                    <a href="javascript:void(0);" class="listof-comics-japan col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Japan</div><div>Watch comic Japan</div></strong></a>
+                                </div>
+                                <div style="margin-bottom:5px;" class="col-12">
+                                    <a href="javascript:void(0);" class="listof-comics-korea col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Japan</div><div>Watch comic Korea</div></strong></a>
+                                </div>
+                                <div style="margin-bottom:5px; display: none;" class="col-12">
+                                    <a href="javascript:void(0);" class="listof-comics-china col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Japan</div><div>Watch comic China</div></strong></a>
+                                </div>
+                                <div style="margin-bottom:5px; display: none;" class="col-12">
+                                    <a href="javascript:void(0);" class="listof-comics-vietnam col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Japan</div><div>Watch comic Vietnam</div></strong></a>
+                                </div>
+                                <div style="margin-bottom:5px; display: none;" class="col-12">
+                                    <a href="javascript:void(0);" class="listof-comics-mayas col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Japan</div><div>Watch comic Mayas</div></strong></a>
                                 </div>
                                 <!--<div style="margin-bottom:5px;" class="col-12">
                                     <a href="javascript:void(0);" class="listof-comics col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comics</div><div>Watch comics</div></strong></a>

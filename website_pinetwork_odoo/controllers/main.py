@@ -527,10 +527,35 @@ class PiNetworkBaseController(http.Controller):
         
         return http.request.redirect('https://drive.google.com/embeddedfolderview?id=1hmMRriG3cDlj7yPtSIQs-f3D9q-isXJ4#list')
     
-    @http.route('/listof-comics-1/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
-    def listof_comics_1(self, **kw):
+    @http.route('/listof-comics-tech/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics_tech(self, **kw):
         
         return http.request.redirect('https://drive.google.com/file/d/1-aUVuw5vGeDlR4ERKhwRirehqrkvgyWx/preview')
+    
+    @http.route('/listof-comics-japan/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics_japan(self, **kw):
+        
+        return http.request.redirect('https://drive.google.com/file/d/1W4B96wB5QNpaexkFUxIzwpi08ltDmeoI/preview')
+    
+    @http.route('/listof-comics-korea/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics_korea(self, **kw):
+        
+        return http.request.redirect('https://drive.google.com/file/d/1feaktTJi_4lghRbjbqAwOR2OaOJWlWH4/preview')
+    
+    @http.route('/listof-comics-china/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics_china(self, **kw):
+        
+        return http.request.redirect('https://drive.google.com/file/d/1feaktTJi_4lghRbjbqAwOR2OaOJWlWH4/preview')
+    
+    @http.route('/listof-comics-vietnam/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics_vietnam(self, **kw):
+        
+        return http.request.redirect('https://drive.google.com/file/d/1feaktTJi_4lghRbjbqAwOR2OaOJWlWH4/preview')
+    
+    @http.route('/listof-comics-mayas/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics_mayas(self, **kw):
+        
+        return http.request.redirect('https://drive.google.com/file/d/1feaktTJi_4lghRbjbqAwOR2OaOJWlWH4/preview')
         
     @http.route('/spring-store/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
     def spring_store(self, **kw):
