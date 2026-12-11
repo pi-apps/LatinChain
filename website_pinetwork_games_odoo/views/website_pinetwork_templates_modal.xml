@@ -1203,9 +1203,9 @@
                                     $(".search-collectibles").trigger(e_keyup);
                                 }
                                 
-                                $(".listof-comics").click(function(){
+                                /*$(".listof-comics").click(function(){
                                     $.colorbox({fixed: true, href:"/listof-comics", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
-                                });
+                                });*/
                                 
                                 $(".listof-comics-1").click(function(){
                                     $.colorbox({fixed: true, href:"/listof-comics-1", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
@@ -1311,9 +1311,9 @@
                                 <div style="margin-bottom:5px;" class="col-12">
                                     <a href="javascript:void(0);" class="listof-comics-1 col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic 1</div><div>Watch comic 1</div></strong></a>
                                 </div>
-                                <div style="margin-bottom:5px;" class="col-12">
+                                <!--<div style="margin-bottom:5px;" class="col-12">
                                     <a href="javascript:void(0);" class="listof-comics col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comics</div><div>Watch comics</div></strong></a>
-                                </div>
+                                </div>-->
                                 <div style="margin-bottom:5px" class="col-12">
                                     <a href="https://latinchaintest9869.pinet.com/index-nopopup" target="_blank" class="col-12 btn btn-link mb-2 o_default_snippet_text">Go to LatinChain Testnet</a>
                                 </div>
