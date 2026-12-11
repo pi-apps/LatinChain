@@ -3140,6 +3140,34 @@ $( document ).ready(function() {
         showImageModal($("#latinchain_specs").val(), 'LatinChain Specs');
     });
     
+    /*$(".listof-comics").click(function(){
+        $.colorbox({fixed: true, href:"/listof-comics", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
+    });*/
+    
+    $(".listof-comics-tech").click(function(){
+        $.colorbox({fixed: true, href:"/listof-comics-tech", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
+    });
+    
+    $(".listof-comics-japan").click(function(){
+        $.colorbox({fixed: true, href:"/listof-comics-japan", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
+    });
+    
+    $(".listof-comics-korea").click(function(){
+        $.colorbox({fixed: true, href:"/listof-comics-korea", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
+    });
+    
+    $(".listof-comics-china").click(function(){
+        $.colorbox({fixed: true, href:"/listof-comics-china", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
+    });
+    
+    $(".listof-comics-vietnam").click(function(){
+        $.colorbox({fixed: true, href:"/listof-comics-vietnam", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
+    });
+    
+    $(".listof-comics-mayas").click(function(){
+        $.colorbox({fixed: true, href:"/listof-comics-mayas", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
+    });
+    
     $( ".pi-hackathon-info" ).click(function() {
         $.colorbox({fixed: true, href:"/modal-vote", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
     });
