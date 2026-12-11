@@ -521,6 +521,16 @@ class PiNetworkBaseController(http.Controller):
         amazon_aff_code = self.get_amazon_affiliate_code()
         
         return http.request.redirect('https://www.amazon.com/dp/B0F771VKRF' + '?tag=' + amazon_aff_code)
+    
+    @http.route('/listof-comics/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics(self, **kw):
+        
+        return http.request.redirect('https://drive.google.com/embeddedfolderview?id=1hmMRriG3cDlj7yPtSIQs-f3D9q-isXJ4#list')
+    
+    @http.route('/listof-comics-1/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics_1(self, **kw):
+        
+        return http.request.redirect('https://drive.google.com/file/d/1-aUVuw5vGeDlR4ERKhwRirehqrkvgyWx/preview')
         
     @http.route('/spring-store/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
     def spring_store(self, **kw):
