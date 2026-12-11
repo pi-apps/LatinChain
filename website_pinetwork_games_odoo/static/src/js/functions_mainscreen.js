@@ -3168,6 +3168,18 @@ $( document ).ready(function() {
         $.colorbox({fixed: true, href:"/listof-comics-mayas", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
     });
     
+    $(".listof-comics-venezuela").click(function(){
+        $.colorbox({fixed: true, href:"/listof-comics-venezuela", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
+    });
+    
+    $(".listof-comics-honduras").click(function(){
+        $.colorbox({fixed: true, href:"/listof-comics-honduras", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
+    });
+    
+    $(".listof-comics-argentina").click(function(){
+        $.colorbox({fixed: true, href:"/listof-comics-argentina", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
+    });
+    
     $( ".pi-hackathon-info" ).click(function() {
         $.colorbox({fixed: true, href:"/modal-vote", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
     });

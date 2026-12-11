@@ -556,6 +556,21 @@ class PiNetworkBaseController(http.Controller):
     def listof_comics_mayas(self, **kw):
         
         return http.request.redirect('https://drive.google.com/file/d/1feaktTJi_4lghRbjbqAwOR2OaOJWlWH4/preview')
+    
+    @http.route('/listof-comics-venezuela/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics_venezuela(self, **kw):
+        
+        return http.request.redirect('https://drive.google.com/file/d/1feaktTJi_4lghRbjbqAwOR2OaOJWlWH4/preview')
+    
+    @http.route('/listof-comics-honduras/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics_honduras(self, **kw):
+        
+        return http.request.redirect('https://drive.google.com/file/d/1feaktTJi_4lghRbjbqAwOR2OaOJWlWH4/preview')
+    
+    @http.route('/listof-comics-argentina/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def listof_comics_argentina(self, **kw):
+        
+        return http.request.redirect('https://drive.google.com/file/d/1feaktTJi_4lghRbjbqAwOR2OaOJWlWH4/preview')
         
     @http.route('/spring-store/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
     def spring_store(self, **kw):

@@ -1272,6 +1272,39 @@
                                         }
                                     });
                                 });
+                                
+                                $(".listof-comics-venezuela").click(function(){
+                                    $.colorbox({fixed: true, href:"/listof-comics-venezuela", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
+                                        onOpen: function() {
+                                            $("body").css("overflow", "hidden");
+                                        },
+                                        onClosed: function() {
+                                            $("body").css("overflow", "auto");
+                                        }
+                                    });
+                                });
+                                
+                                $(".listof-comics-honduras").click(function(){
+                                    $.colorbox({fixed: true, href:"/listof-comics-honduras", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
+                                        onOpen: function() {
+                                            $("body").css("overflow", "hidden");
+                                        },
+                                        onClosed: function() {
+                                            $("body").css("overflow", "auto");
+                                        }
+                                    });
+                                });
+                                
+                                $(".listof-comics-argentina").click(function(){
+                                    $.colorbox({fixed: true, href:"/listof-comics-argentina", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
+                                        onOpen: function() {
+                                            $("body").css("overflow", "hidden");
+                                        },
+                                        onClosed: function() {
+                                            $("body").css("overflow", "auto");
+                                        }
+                                    });
+                                });
                             });
                         </script>
                         
@@ -1380,6 +1413,15 @@
                                 </div>
                                 <div style="margin-bottom:5px;" class="col-12">
                                     <a href="javascript:void(0);" class="listof-comics-mayas col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Mayas</div><div>Watch comic Mayas</div></strong></a>
+                                </div>
+                                <div style="margin-bottom:5px;" class="col-12">
+                                    <a href="javascript:void(0);" class="listof-comics-venezuela col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Venezuela</div><div>Watch comic Venezuela</div></strong></a>
+                                </div>
+                                <div style="margin-bottom:5px;" class="col-12">
+                                    <a href="javascript:void(0);" class="listof-comics-honduras col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Honduras</div><div>Watch comic Honduras</div></strong></a>
+                                </div>
+                                <div style="margin-bottom:5px;" class="col-12">
+                                    <a href="javascript:void(0);" class="listof-comics-argentina col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Argentina</div><div>Watch comic Argentina</div></strong></a>
                                 </div>
                                 <!--<div style="margin-bottom:5px;" class="col-12">
                                     <a href="javascript:void(0);" class="listof-comics col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comics</div><div>Watch comics</div></strong></a>
