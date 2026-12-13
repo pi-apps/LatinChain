@@ -2577,6 +2577,21 @@
                                         <h3>Udemy courses: LatinChain Academy</h3>
                                         <h5>(all courses with personalized Certificate of Completion)</h5>
                                     </div>
+                                    <h5 style="padding:10px;" class="border-gradient-rounded product"><strong>Boost your career today! Master new skills with Udemy at LatinChain Academy and earn your certificate upon completion.</strong><br/> (<div style="display:inline;">Tech, Languages, Business</div>) (<div style="display:inline;">English, Spanish</div>)<div style="">Udemy Courses Author: César Cordero</div> <t t-if="with_links"><a href="https://www.udemy.com/user/cesar-cordero-rodriguez/" target="_blank">All our Udemy courses</a></t>
+                                        <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
+                                            <br/>
+                                            <ins class="adsbygoogle"
+                                                 style="display:block"
+                                                 data-ad-client="ca-pub-2334449220276386"
+                                                 data-ad-slot="6625994850"
+                                                 data-ad-format="auto"
+                                                 data-full-width-responsive="true"></ins>
+                                            <script>
+                                                 (adsbygoogle = window.adsbygoogle || []).push({});
+                                            </script>
+                                            <br/>
+                                        </div>
+                                    </h5>
                                     <h5 style="padding:10px;" class="border-gradient-rounded product"><img src="https://img-c.udemycdn.com/course/200_H/6505675_3364_4.jpg" width="180px" height="110px" /><br/><strong>How to develop a Pi App on Pi Network: LatinChain Academy</strong><br/> (<div style="display:inline;">Tech</div>) (<div style="display:inline;">English</div>)<div style="">Udemy Course Author: César Cordero</div> <t t-if="with_links"><a href="/piapps-course/" target="_blank">Udemy course</a></t>
                                         <div t-if="(shopping and not option) or (shopping and option=='courses')" class="col-12 my-3" style="text-align:center; min-height: 250px;">
                                             <br/>
