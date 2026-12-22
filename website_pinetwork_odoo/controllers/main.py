@@ -516,8 +516,20 @@ class PiNetworkBaseController(http.Controller):
         elif accessed_path in ['/collection-2025-book/ebook']:
             return http.request.redirect('https://www.amazon.com/dp/B0FPPVRGWG' + '?tag=' + amazon_aff_code)
         
-    @http.route('/books-collection/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
-    def books_collection(self, **kw):
+    @http.route(['/books-collection/', '/books-collection-tech/'], type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def books_collection_tech(self, **kw):
+        amazon_aff_code = self.get_amazon_affiliate_code()
+        
+        return http.request.redirect('https://www.amazon.com/dp/B0HXC7JPLX' + '?tag=' + amazon_aff_code)
+        
+    @http.route('/books-collection-personal/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def books_collection_personal(self, **kw):
+        amazon_aff_code = self.get_amazon_affiliate_code()
+        
+        return http.request.redirect('https://www.amazon.com/dp/B0HXCCTH9Q' + '?tag=' + amazon_aff_code)
+        
+    @http.route('/books-collection-sci-fi/', type='http', auth="public", website=True, methods=['GET'], csrf=False)
+    def books_collectionsci_fi(self, **kw):
         amazon_aff_code = self.get_amazon_affiliate_code()
         
         return http.request.redirect('https://www.amazon.com/dp/B0F771VKRF' + '?tag=' + amazon_aff_code)
