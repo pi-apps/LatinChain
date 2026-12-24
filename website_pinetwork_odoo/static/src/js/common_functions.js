@@ -16,8 +16,8 @@ async function loadMessageLatinChain(){
                                             '<div style="display: block; ">' +
                                                 loading_latinchain_pre +
                                             '</div>' +
-                                            '<div id="loading-message-section" class="justify-content-center text-center" style="display: none; margin-top: 15px;">' +
-                                                '<video style="display: none; border-radius: 30% !important; max-width: 200px !important; max-height: 130px !important; min-height: 130px !important; aspect-ratio: 16 / 9 !important; object-fit: cover !important;" id="loading-message-video" muted="muted" playsinline="playsinline" loop="loop" width="250" height="150">' +
+                                            '<div id="loading-message-section" class="align-items-center justify-content-center text-center" style="display: none; margin-top: 15px; text-align: center; margin-left: auto; margin-right: auto;">' +
+                                                '<video style="display: none; border-radius: 30% !important; max-width: 200px !important; max-height: 130px !important; min-height: 130px !important; aspect-ratio: 16 / 9 !important; object-fit: cover !important; margin-left: auto; margin-right: auto;" id="loading-message-video" muted="muted" playsinline="playsinline" loop="loop" width="250" height="150">' +
                                                   '<source src="/website_pinetwork_games_odoo/static/src/video/video-presentation-latinchain.mp4?v=1.103" type="video/mp4" />' +
                                                 '</video>' +
                                             '</div>' +
