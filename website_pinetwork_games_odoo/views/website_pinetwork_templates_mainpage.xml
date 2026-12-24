@@ -2441,8 +2441,7 @@
                                 <br/>
                             </div>
                             <div class="p-3 mb-2 bg-info bg-gradient text-white rounded">
-                                Last 24 hours: 
-                                <br/>
+                                <div>Last 24 hours:</div>
                                 <table class="table text-white table-hover table-dark" style="word-break: break-word;">
                                     <thead>
                                         <tr>
@@ -4240,6 +4239,24 @@
                                                     <a class="btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;" href="https://link.repocket.com/E3c2" target="_blank"><div style=""><i class="fa-solid fa-battery-full"></i></div><div style="">Repocket</div></a>
                                                 </div>-->
                                             </div>
+                                        </div>
+                                        
+                                        <div class="p-3 mb-2 bg-info bg-gradient text-white rounded">
+                                            <div>Last 24 hours:</div>
+                                            <table class="table text-white table-hover table-dark" style="word-break: break-word;">
+                                                <thead>
+                                                    <tr>
+                                                        <td>Users</td>
+                                                        <!--<td>Transactions</td>-->
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td><span t-esc="'{:,}'.format(total_users_daily_count)" /></td>
+                                                        <!--<td><span t-esc="'{:,}'.format(total_transactions_daily_count)" /></td>-->
+                                                    </tr>
+                                                </tbody>
+                                            </table>
                                         </div>
                                         
                                         <div class="latinchain-ads" style="margin-bottom: 10px; display: flex; justify-content: center; align-items: center; width: 100%;">
