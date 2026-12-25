@@ -2440,7 +2440,7 @@
                                 
                                 <br/>
                             </div>
-                            <div class="p-3 mb-2 bg-info bg-gradient text-white rounded">
+                            <div class="p-3 mb-2 bg-info bg-gradient text-white" style="border-radius: 20px;">
                                 <div>Last 24 hours:</div>
                                 <table class="table text-white table-hover table-dark" style="word-break: break-word;">
                                     <thead>
@@ -4241,22 +4241,24 @@
                                             </div>
                                         </div>
                                         
-                                        <div class="p-3 mb-2 bg-info bg-gradient text-white rounded" style="font-size: 16px;">
-                                            <div>Last 24 hours:</div>
-                                            <table class="table text-white table-hover table-dark" style="word-break: break-word;">
-                                                <thead>
-                                                    <tr>
-                                                        <td>Users</td>
-                                                        <!--<td>Transactions</td>-->
-                                                    </tr>
-                                                </thead>
-                                                <tbody>
-                                                    <tr>
-                                                        <td><span t-esc="'{:,}'.format(total_users_daily_count)" /></td>
-                                                        <!--<td><span t-esc="'{:,}'.format(total_transactions_daily_count)" /></td>-->
-                                                    </tr>
-                                                </tbody>
-                                            </table>
+                                        <div class="row">
+                                            <div class="p-3 mb-2 bg-info bg-gradient text-white col-12" style="font-size: 16px; border-radius: 20px;">
+                                                <div>Last 24 hours:</div>
+                                                <table class="table text-white table-hover table-dark" style="word-break: break-word;">
+                                                    <thead>
+                                                        <tr>
+                                                            <td>Users</td>
+                                                            <!--<td>Transactions</td>-->
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td><span t-esc="'{:,}'.format(total_users_daily_count)" /></td>
+                                                            <!--<td><span t-esc="'{:,}'.format(total_transactions_daily_count)" /></td>-->
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
                                         </div>
                                         
                                         <div class="latinchain-ads" style="margin-bottom: 10px; display: flex; justify-content: center; align-items: center; width: 100%;">
@@ -4349,7 +4351,7 @@
                                     </div>
                                     
                                     <div class="row">
-                                        <div class="p-3 mb-2 rounded col-12" style="color: #ffffff !important; background-color: #1f2434 !important; font-size: 16px; margin-top: 10px; padding: 3px">Share in Social Networks:<br/><br/>
+                                        <div class="p-3 mb-2 col-12" style="border-radius: 20px; color: #ffffff !important; background-color: #1f2434 !important; font-size: 16px; margin-top: 10px; padding: 3px">Share in Social Networks:<br/><br/>
                                             <button class="btn btn-outline-primary button-share" style="border-radius: 50%; border: 2px solid;"><i class="fa fa-share-alt"></i></button><br/><br/>
                                             
                                             <div class="container" style="text-align:center">
