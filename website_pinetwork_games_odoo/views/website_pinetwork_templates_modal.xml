@@ -1207,7 +1207,7 @@
                                     $.colorbox({fixed: true, href:"/listof-comics", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%"});
                                 });*/
                                 
-                                $(".listof-comics-tech").click(function(){
+                                /*$(".listof-comics-tech").click(function(){
                                     $.colorbox({fixed: true, href:"/listof-comics-tech", iframe:true, width: "100%", height: "100%", maxWidth: "100%", maxHeight: "100%",
                                         onOpen: function() {
                                             $("body").css("overflow", "hidden");
@@ -1304,7 +1304,7 @@
                                             $("body").css("overflow", "auto");
                                         }
                                     });
-                                });
+                                });*/
                             });
                         </script>
                         
@@ -1399,6 +1399,7 @@
                                 <div style="margin-bottom:5px" class="col-12">
                                     <a href="https://latinchaintest9869.pinet.com/index-nopopup" target="_blank" class="col-12 btn btn-link mb-2 o_default_snippet_text">Go to LatinChain Testnet</a>
                                 </div>
+                                <!--
                                 <div style="margin-bottom:5px;" class="col-12">
                                     <a href="javascript:void(0);" class="listof-comics-tech col-12 btn btn-info font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Tech</div><div>Watch comic Tech</div></strong></a>
                                 </div>
@@ -1426,6 +1427,7 @@
                                 <div style="margin-bottom:5px;" class="col-12">
                                     <a href="javascript:void(0);" class="listof-comics-argentina col-12 btn btn-info font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comic Argentina</div><div>Watch comic Argentina</div></strong></a>
                                 </div>
+                                -->
                                 <!--<div style="margin-bottom:5px;" class="col-12">
                                     <a href="javascript:void(0);" class="listof-comics col-12 btn btn-success font-weight-bold text-white border-success" style="border: 2px solid; filter: contrast(100%) !important;"><strong><div><i class="fa-solid fa-lightbulb"></i></div><div>César's Comics</div><div>Watch comics</div></strong></a>
                                 </div>-->
